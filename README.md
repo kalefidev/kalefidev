@@ -1,282 +1,76 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:050505,50:6d28d9,100:a855f7&text=KAIQUE%20CALEFI&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050505,50:6d28d9,100:a855f7&text=KAIQUE%20CALEFI&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=800&color=C084FC&center=true&vCenter=true&width=900&lines=SYSTEM+BOOTING...;DIGITAL+SOLUTIONS+DEVELOPER;REACT+%7C+NEXT.JS+%7C+TYPESCRIPT;AI+%7C+AUTOMATION+%7C+CRM;APIs+%7C+SUPABASE+%7C+N8N;WELCOME+TO+MY+CODE+UNIVERSE"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=800&color=C084FC&center=true&vCenter=true&width=900&lines=Desenvolvedor+de+Automa%C3%A7%C3%B5es+e+IA;n8n+%7C+OpenAI+%7C+Supabase;WhatsApp+%7C+Docker+%7C+Next.js;Dispon%C3%ADvel+para+trabalho+remoto"/>
 
 </div>
 
 ---
 
-## 🤖 KAIQUE AI CORE
+## Sobre
 
-```bash
-╭────────────────────────────╮
-│     KAIQUE SYSTEM v2.0     │
-╰────────────────────────────╯
+Crio automações e agentes de IA que tiram tarefas repetitivas do dia a dia de empresas: atendimento no WhatsApp, agendamento, controle de estoque e prospecção de clientes.
 
-Initializing system...
+Desde 2024 desenvolvo sites, sistemas e automações para clientes reais. Hoje meu foco é **automação e IA**.
 
-████████████████████ 100%
-
-✔️ Developer detected
-✔️ Creativity enabled
-✔️ Code engine activated
-✔️ AI workflows loaded
-✔️ Automations connected
-✔️ Projects loaded
-
-STATUS: ONLINE 🚀
-```
+- 📍 Brasília, DF (remoto)
+- 🕐 Disponível das 13h às 22h (horário de Brasília)
+- 🔭 Estudando: IA aplicada, RAG e agentes, e inglês
 
 ---
 
-## 👨‍💻 About Me
-
-```javascript
-const Kaique = {
-
- name: "Kaique Calefi",
-
- role: "Digital Solutions Developer",
-
- location: "Brazil 🇧🇷",
-
- stack: {
-
-    frontend: [
-      "React",
-      "Next.js",
-      "JavaScript",
-      "TypeScript",
-      "HTML",
-      "CSS",
-      "Redux",
-      "Context API"
-    ],
-
-    backend: [
-      "Node.js",
-      "Python",
-      "REST APIs",
-      "Webhooks"
-    ],
-
-    database: [
-      "Supabase",
-      "PostgreSQL",
-      "MySQL",
-      "Firebase"
-    ],
-
-    automation: [
-      "n8n",
-      "Zapier",
-      "AI Agents",
-      "Google Sheets"
-    ],
-
-    integrations: [
-      "WhatsApp",
-      "Google Calendar",
-      "Google Maps",
-      "Mercado Livre",
-      "Stripe",
-      "PagSeguro"
-    ]
-
- },
-
- tools: [
-   "Git",
-   "GitHub",
-   "GitHub Actions",
-   "VS Code",
-   "Postman",
-   "Docker",
-   "Vercel",
-   "Figma",
-   "Bash"
- ],
-
- skills: [
-   "Responsive Web Development",
-   "Landing Pages",
-   "CRM Systems",
-   "Process Automation",
-   "AI Agents",
-   "API Integrations",
-   "UX/UI",
-   "Web Performance",
-   "Data Monitoring",
-   "Price Monitoring",
-   "E-commerce Integrations",
-   "Payment Integrations",
-   "Digital Marketing",
-   "Project Organization",
-   "Business Process Optimization"
- ],
-
- passion:
- "Building digital solutions that solve real business problems 🚀"
-
-}
-```
-
----
-
-## ⚡ Tech Stack
+## Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,redux,firebase,supabase,postgres,mysql,docker,git,github,vscode,figma&perline=9"/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,tailwind,threejs,supabase,postgres,docker,git,github,vercel&perline=13"/>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Zapier-Automation-FF4F00?style=for-the-badge&logo=zapier&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/WhatsApp-Integrations-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Google%20Calendar-Scheduling-4285F4?style=for-the-badge&logo=googlecalendar&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Google%20Maps-API-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/REST%20API-Integrations-8A2BE2?style=for-the-badge&logo=fastapi&logoColor=white"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Stripe-Payments-635BFF?style=for-the-badge&logo=stripe&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/PagSeguro-Payments-00B241?style=for-the-badge&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Postman-API%20Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Vercel-Deploy-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/n8n-Automa%C3%A7%C3%A3o-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini-API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/WhatsApp-Evolution%20API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Calendar-Agendamento-4285F4?style=for-the-badge&logo=googlecalendar&logoColor=white"/>
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## Projetos
 
-| 🚀 Project | 💡 Description |
+| Projeto | O que é |
 |---|---|
-| 🩺 **FonoCRM** | Web CRM for clinics with patient management, appointment history, Google Calendar synchronization and an operational dashboard connected to Supabase |
-| 🤖 **Atendimento Libertad** | WhatsApp automation with exam menus, data collection, real-time availability checking and automatic appointment confirmation |
-| ✂️ **Ferro & Fio** | Complete barbershop digital experience with responsive design, service presentation, location and WhatsApp booking flow |
-| 📊 **Radar de Ofertas** | E-commerce monitoring system with opportunity filters, price history, data processing and automated offer publishing |
-| 🛒 **Monitor Mercado Livre** | Marketplace monitoring solution focused on products, listings, prices and opportunity identification |
-| 🌐 **Portfolio** | Personal developer portfolio with editorial design, responsive interfaces, animations, performance optimization and LiquidMetal shader experience |
+| 🩺 **Bot de atendimento para clínica** | Bot de WhatsApp para uma clínica real, com n8n, RAG, Supabase e OpenAI. Responde pacientes, agenda no Google Calendar e transfere para um atendente humano quando necessário. |
+| 🎯 **Prospector automático** | Busca leads no Google Maps (Docker/Linux), envia mensagens personalizadas pelo WhatsApp com n8n e trata objeções. Rodando com leads reais. |
+| 🧴 **[Casa Smell](https://casa-smell.casa-smell.workers.dev)** | Catálogo de perfumes para um cliente, com estoque (mais de 70 itens) atualizado por automação no WhatsApp. |
+| 🏢 **Neovian OS** | CRM sob medida para uma empresa real, com back-end em Supabase. |
+| 🔎 **[Neofy](https://neofy.pages.dev)** | SaaS em desenvolvimento que acha negócios sem site e entrega o lead com a mensagem pronta. Usa Gemini. |
+| 🧰 **[Dev Tools Library](https://biblioteca.kaiquecalefi.online/)** · [código](https://github.com/kalefidev/biblioteca-dev) | Catálogo de 300 ferramentas para devs, com métricas do GitHub e do npm, busca e comparação. Em desenvolvimento. |
+| 🏙️ **[Site imobiliário 3D](https://site-ap-alpha.vercel.app)** | Demonstração: fachada interativa que abre até a planta em 3D de cada unidade. |
+| 🌐 **[Portfólio 3D](https://site.kaiquecalefi.online)** | Arquivo interativo de estudos e projetos, feito com Next.js, Three.js e GSAP. |
+| ✂️ **[Ferro & Fio](https://github.com/kalefidev/BASE-Barbearias)** | Demonstração: site de barbearia fictícia com agendamento pelo WhatsApp. |
 
 ---
 
-## 🧠 Current Mission
-
-```bash
-> Loading objectives...
-
-[██████████] Web Development
-
-[█████████░] React & Next.js
-
-[█████████░] CRM & Business Systems
-
-[█████████░] Process Automation
-
-[████████░░] Artificial Intelligence
-
-[█████████░] APIs & Integrations
-
-[████████░░] Data & Monitoring
-
-[████████░░] DevOps & Deploy
-
-[██████████] Creating Real Projects
-
-STATUS:
-Never stop learning 🚀
-```
-
----
-
-## 📊 GitHub Analytics
+## Contato
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Kaique-959&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaique-959&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Kaique-959&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Kaique-959&theme=tokyonight&no-frame=true&margin-w=15"/>
-
-</div>
-
----
-
-## 🐍 Contribution Animation
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Kaique-959/Kaique-959/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
----
-
-## 🌎 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/Kaique-959">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github"/>
-</a>
 
 <a href="https://www.linkedin.com/in/kaiquecalefi">
 <img src="https://img.shields.io/badge/LinkedIn-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
 <a href="https://site.kaiquecalefi.online/">
-<img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portf%C3%B3lio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-
-<a href="mailto:comercial.kalefiorg@gmail.com">
+<a href="mailto:kaiquecalefi.dev@gmail.com">
 <img src="https://img.shields.io/badge/Email-8A2BE2?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
 <a href="https://wa.me/5561994028229">
 <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 
 </div>
 
----
-
-<div align="center">
-
-###  "Turning ideas into code and real problems into digital solutions."
-
-<img src="https://komarev.com/ghpvc/?username=Kaique-959&style=for-the-badge&color=8A2BE2"/>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:050505,50:6d28d9,100:a855f7"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:050505,50:6d28d9,100:a855f7"/>
