@@ -24,7 +24,7 @@ Desde 2024 desenvolvo sites, sistemas e automações para clientes reais. Hoje m
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,tailwind,threejs,supabase,postgres,docker,git,github,vercel&perline=13"/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,python,fastapi,java,spring,angular,dotnet,tailwind,threejs,supabase,postgres,mongodb,rabbitmq,docker,kubernetes,aws,grafana,git,github,vercel&perline=12"/>
 
 <br><br>
 
@@ -38,14 +38,46 @@ Desde 2024 desenvolvo sites, sistemas e automações para clientes reais. Hoje m
 
 ---
 
-## Projetos
+## Projetos de demonstração
+
+Projetos fictícios, com código aberto, testes, CI e README em formato de case (problema, decisões e o que eu faria a seguir).
+
+### Full stack com TypeScript
+
+| Projeto | O que faz | Stack |
+|---|---|---|
+| 🕯️ **[Loja de pedidos](https://github.com/kalefidev/loja-pedidos)** · [no ar](https://loja-pedidos-opal.vercel.app) | Loja com catálogo, carrinho, login, checkout, "meus pedidos" e painel de admin com controle de estoque. | React 19, Express 5, Prisma, PostgreSQL, JWT, Storybook, Vitest, Playwright, Docker, Vercel |
+
+### Python e dados
+
+| Projeto | O que faz | Stack |
+|---|---|---|
+| 📈 **[Coletor de preços](https://github.com/kalefidev/coletor-precos)** · [painel](https://coletor-precos.vercel.app/painel/) | Coleta catálogos todo dia, guarda o histórico de preço e publica numa API com painel de gráficos. | Python, Playwright, FastAPI, SQLAlchemy 2, Alembic, PostgreSQL, pytest, Docker, Ubuntu |
+
+### Java, Angular e .NET
+
+| Projeto | O que faz | Stack |
+|---|---|---|
+| 🎫 **[Helpdesk](https://github.com/kalefidev/helpdesk-java)** | Chamados de TI com SLA por prioridade, eventos em fila e worker que registra notificações. | Java 21, Spring Boot, Angular, .NET, RabbitMQ, PostgreSQL, Prometheus, Grafana, Docker, Kubernetes (kind) |
+
+### Sistema de clínica (quatro projetos que se conectam)
+
+| Projeto | O que faz | Stack |
+|---|---|---|
+| 🩺 **[API de agendamentos](https://github.com/kalefidev/clinica-api)** · [no ar](https://clinica-api-theta.vercel.app/docs) | Pacientes, profissionais e consultas, com bloqueio de reserva dupla. | Node.js, Express, MongoDB, Zod, Jest |
+| ☁️ **[API serverless](https://github.com/kalefidev/clinica-api-serverless)** | A mesma agenda sem servidor fixo, com upload de documentos. | AWS Lambda, API Gateway, DynamoDB, S3, SAM |
+| 💬 **[Assistente com RAG](https://github.com/kalefidev/clinica-rag-assistant)** | Responde com base nos documentos da clínica, citando a fonte, e consulta horários livres. | Python, FastAPI, LangChain, Gemini, ChromaDB |
+| 🤖 **[Robô de importação](https://github.com/kalefidev/clinica-rpa)** | Lê agendamentos de planilha ou PDF, valida e envia para a API, com relatório. | Python, openpyxl, pdfplumber, pytest |
+
+---
+
+## Projetos para clientes e pessoais
 
 | Projeto | O que é |
 |---|---|
 | 🩺 **Bot de atendimento para clínica** | Bot de WhatsApp para uma clínica real, com n8n, RAG, Supabase e OpenAI. Responde pacientes, agenda no Google Calendar e transfere para um atendente humano quando necessário. |
 | 🎯 **Prospector automático** | Busca leads no Google Maps (Docker/Linux), envia mensagens personalizadas pelo WhatsApp com n8n e trata objeções. Rodando com leads reais. |
 | 🧴 **[Casa Smell](https://casa-smell.casa-smell.workers.dev)** | Catálogo de perfumes para um cliente, com estoque (mais de 70 itens) atualizado por automação no WhatsApp. |
-| 🏥 **Sistema de clínica** (demonstração) | Quatro projetos que se conectam: [API de agendamentos](https://github.com/kalefidev/clinica-api) (Node.js, Express, MongoDB), [versão serverless na AWS](https://github.com/kalefidev/clinica-api-serverless) (Lambda, DynamoDB, S3), [assistente com RAG](https://github.com/kalefidev/clinica-rag-assistant) (Python, LangChain, Gemini) e [robô de importação](https://github.com/kalefidev/clinica-rpa) (Python, planilha e PDF). |
 | 🏢 **Neovian OS** | CRM sob medida para uma empresa real, com back-end em Supabase. |
 | 🔎 **[Neofy](https://neofy.pages.dev)** | SaaS em desenvolvimento que acha negócios sem site e entrega o lead com a mensagem pronta. Usa Gemini. |
 | 🧰 **[Dev Tools Library](https://biblioteca.kaiquecalefi.online/)** · [código](https://github.com/kalefidev/biblioteca-dev) | Catálogo de 300 ferramentas para devs, com métricas do GitHub e do npm, busca e comparação. Em desenvolvimento. |
