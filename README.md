@@ -42,6 +42,12 @@ Desde 2024 desenvolvo sites, sistemas e automações para clientes reais. Hoje m
 
 Projetos fictícios, com código aberto, testes, CI e README em formato de case (problema, decisões e o que eu faria a seguir).
 
+### IA aplicada
+
+| Projeto | O que faz | Stack |
+|---|---|---|
+| 🤖 **[Atendente com IA](https://github.com/kalefidev/atendente-ia)** · [painel no ar](https://atendente-ia-coral.vercel.app) | Atendente de WhatsApp para uma loja: responde políticas citando a fonte (RAG), consulta produtos e pedidos por um servidor MCP próprio, só grava pedido depois do "sim" do cliente e passa a conversa para uma pessoa no painel. Medido por evals automatizados. | TypeScript, Vercel AI SDK, MCP, Next.js, Supabase (pgvector, Auth, RLS), Hono, n8n, Evolution API, Vitest, Playwright |
+
 ### Full stack com TypeScript
 
 | Projeto | O que faz | Stack |
