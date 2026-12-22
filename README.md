@@ -23,18 +23,21 @@ Crio APIs, automações e integrações. Desde 2024 desenvolvo sites, sistemas e
 
 | Projeto | O que faz | Stack |
 |---|---|---|
-| 🤖 **[Atendente com IA](https://github.com/kalefidev/atendente-ia)**<br>[ver no ar](https://atendente-ia-coral.vercel.app) | Atende clientes de uma loja citando a fonte da resposta, consulta produtos por um servidor MCP próprio e passa a conversa para uma pessoa. Qualidade medida por evals automatizados. | TypeScript, MCP, Next.js, Supabase, n8n |
-| 🕯️ **[Loja de pedidos](https://github.com/kalefidev/loja-pedidos)**<br>[ver no ar](https://loja-pedidos-opal.vercel.app) | Loja completa: catálogo, login, checkout e painel de admin com controle de estoque. | React, Express, Prisma, PostgreSQL, Docker |
-| 📈 **[Coletor de preços](https://github.com/kalefidev/coletor-precos)**<br>[ver no ar](https://coletor-precos.vercel.app/painel/) | Coleta catálogos todo dia, guarda o histórico de preço e publica numa API com painel. | Python, FastAPI, SQLAlchemy, PostgreSQL |
+| 📦 **[Pedidos na AWS](https://github.com/kalefidev/pedidos-aws)**<br>[API no ar](https://xsoxdik1gk.execute-api.us-east-2.amazonaws.com) (pede login) | Pedidos orientados a eventos, feitos para não perder nem duplicar pedido: outbox, filas com DLQ e consumidores idempotentes. | TypeScript, Lambda, DynamoDB, SNS/SQS, Terraform |
+| 💰 **[Carteira digital](https://github.com/kalefidev/carteira-digital-api)**<br>[ver no ar](https://carteira-digital-api-nu.vercel.app/docs) | Depósito, transferência, estorno e extrato, com o saldo certo mesmo com requisições simultâneas. Em 1 milhão de lançamentos (banco local, cache quente), o extrato de até 1 ano atrás foi de 145,2 ms para 0,094 ms. | TypeScript, Fastify, PostgreSQL (SQL à mão) |
+| 🔒 **[MCP Postgres leitura](https://github.com/kalefidev/mcp-postgres-leitura)**<br>[servidor remoto](https://x3o3mrx838.execute-api.us-east-2.amazonaws.com/mcp) (pede login) | Deixa um assistente consultar um PostgreSQL sem poder alterar dados nem ler o que não foi liberado. | TypeScript, MCP, PostgreSQL, Lambda, OAuth |
 
 ## Mais projetos
 
 | Projeto | O que faz | Stack |
 |---|---|---|
-| ☁️ **[Clínica serverless](https://github.com/kalefidev/clinica-api-serverless)** | API de agendamentos na AWS, sem reserva dupla mesmo com requisições simultâneas. | Lambda, API Gateway, DynamoDB, S3, SAM |
+| 🤖 **[Atendente com IA](https://github.com/kalefidev/atendente-ia)** | Atende clientes de uma loja citando a fonte da resposta e passa a conversa para uma pessoa. | TypeScript, MCP, Next.js, Supabase, n8n |
+| 🕯️ **[Loja de pedidos](https://github.com/kalefidev/loja-pedidos)** · [ver no ar](https://loja-pedidos-opal.vercel.app) | Loja completa: catálogo, checkout e painel de admin com estoque. | React, Express, Prisma, PostgreSQL |
+| 📈 **[Coletor de preços](https://github.com/kalefidev/coletor-precos)** · [ver no ar](https://coletor-precos.vercel.app/painel/) | Coleta catálogos todo dia e publica o histórico de preço numa API com painel. | Python, FastAPI, PostgreSQL |
+| ☁️ **[Clínica serverless](https://github.com/kalefidev/clinica-api-serverless)** | API de agendamentos na AWS, sem reserva dupla. | Lambda, API Gateway, DynamoDB, SAM |
 | 🩺 **[Clínica API](https://github.com/kalefidev/clinica-api)** · [docs](https://clinica-api-theta.vercel.app/docs) | Pacientes, profissionais e consultas. | Node.js, Express, MongoDB, Jest |
-| 💬 **[Clínica RAG](https://github.com/kalefidev/clinica-rag-assistant)** | Responde com base nos documentos da clínica, citando a fonte. | Python, FastAPI, LangChain, ChromaDB |
-| 📄 **[Clínica RPA](https://github.com/kalefidev/clinica-rpa)** | Lê agendamentos de planilha ou PDF, valida e envia para a API. | Python, openpyxl, pdfplumber |
+| 💬 **[Clínica RAG](https://github.com/kalefidev/clinica-rag-assistant)** | Responde com base nos documentos da clínica, citando a fonte. | Python, FastAPI, LangChain |
+| 📄 **[Clínica RPA](https://github.com/kalefidev/clinica-rpa)** | Lê agendamentos de planilha ou PDF, valida e envia para a API. | Python |
 | 🎫 **[Helpdesk](https://github.com/kalefidev/helpdesk-java)** | Chamados de TI com SLA por prioridade e eventos em fila. | Java, Spring Boot, Angular, .NET, RabbitMQ |
 
 Projetos de demonstração, com dados fictícios, testes, CI e README que explica o problema e as decisões.
@@ -51,5 +54,5 @@ Projetos de demonstração, com dados fictícios, testes, CI e README que explic
 ## Ferramentas
 
 <div align="center">
-<img alt="TypeScript, Node.js, Python, FastAPI, PostgreSQL, MongoDB, AWS, Docker, React, Next.js, Supabase, GitHub Actions" src="https://skillicons.dev/icons?i=ts,nodejs,python,fastapi,postgres,mongodb,aws,docker,react,nextjs,supabase,githubactions&perline=12"/>
+<img alt="TypeScript, Node.js, Python, FastAPI, PostgreSQL, MongoDB, AWS, Terraform, Docker, React, Next.js, GitHub Actions" src="https://skillicons.dev/icons?i=ts,nodejs,python,fastapi,postgres,mongodb,aws,terraform,docker,react,nextjs,githubactions&perline=12"/>
 </div>
