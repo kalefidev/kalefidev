@@ -23,7 +23,7 @@ Crio APIs, automações e integrações. Desde 2024 desenvolvo sites, sistemas e
 
 | Projeto | O que faz | Stack |
 |---|---|---|
-| 📦 **[Pedidos na AWS](https://github.com/kalefidev/pedidos-aws)**<br>[API no ar](https://xsoxdik1gk.execute-api.us-east-2.amazonaws.com) (pede login) | Pedidos orientados a eventos, feitos para não perder nem duplicar pedido: outbox, filas com DLQ e consumidores idempotentes. | TypeScript, Lambda, DynamoDB, SNS/SQS, Terraform |
+| 📦 **[Pedidos na AWS](https://github.com/kalefidev/pedidos-aws)**<br>[API no ar](https://xsoxdik1gk.execute-api.us-east-2.amazonaws.com/pedidos) (pede login) | Pedidos orientados a eventos, feitos para não perder nem duplicar pedido: outbox, filas com DLQ e consumidores idempotentes. | TypeScript, Lambda, DynamoDB, SNS/SQS, Terraform |
 | 💰 **[Carteira digital](https://github.com/kalefidev/carteira-digital-api)**<br>[ver no ar](https://carteira-digital-api-nu.vercel.app/docs) | Depósito, transferência, estorno e extrato, com o saldo certo mesmo com requisições simultâneas. Em 1 milhão de lançamentos (banco local, cache quente), o extrato de até 1 ano atrás foi de 145,2 ms para 0,094 ms. | TypeScript, Fastify, PostgreSQL (SQL à mão) |
 | 🔒 **[MCP Postgres leitura](https://github.com/kalefidev/mcp-postgres-leitura)**<br>[servidor remoto](https://x3o3mrx838.execute-api.us-east-2.amazonaws.com/mcp) (pede login) | Deixa um assistente consultar um PostgreSQL sem poder alterar dados nem ler o que não foi liberado. | TypeScript, MCP, PostgreSQL, Lambda, OAuth |
 
