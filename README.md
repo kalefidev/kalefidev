@@ -31,7 +31,7 @@ Crio APIs, automações e integrações. Desde 2024 desenvolvo sites, sistemas e
 
 | Projeto | O que faz | Stack |
 |---|---|---|
-| 🤖 **[Atendente com IA](https://github.com/kalefidev/atendente-ia)** | Atende clientes de uma loja citando a fonte da resposta e passa a conversa para uma pessoa. | TypeScript, MCP, Next.js, Supabase, n8n |
+| 🤖 **[Atendente com IA](https://github.com/kalefidev/atendente-ia)** · [ver no ar](https://atendente-ia-coral.vercel.app) | Atende clientes de uma loja citando a fonte da resposta e passa a conversa para uma pessoa. | TypeScript, MCP, Next.js, PostgreSQL, n8n |
 | 🕯️ **[Loja de pedidos](https://github.com/kalefidev/loja-pedidos)** · [ver no ar](https://loja-pedidos-opal.vercel.app) | Loja completa: catálogo, checkout e painel de admin com estoque. | React, Express, Prisma, PostgreSQL |
 | 📈 **[Coletor de preços](https://github.com/kalefidev/coletor-precos)** · [ver no ar](https://coletor-precos.vercel.app/painel/) | Coleta catálogos todo dia e publica o histórico de preço numa API com painel. | Python, FastAPI, PostgreSQL |
 | ☁️ **[Clínica serverless](https://github.com/kalefidev/clinica-api-serverless)** | API de agendamentos na AWS, sem reserva dupla. | Lambda, API Gateway, DynamoDB, SAM |
